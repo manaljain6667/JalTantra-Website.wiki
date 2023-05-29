@@ -1,1 +1,16 @@
 Welcome to the JalTantra-Website wiki!
+
+contents of this wiki :
+* [prerequisites](https://github.com/manaljain6667/JalTantra-Website/wiki/Prerequisite-for-JalTantra-System-Looped)
+* Install Tomcat Web Server
+   * Uninstall tomcat
+* Clone GitRepo
+* Install IntelliJ
+   * Edit configurations in Intellij
+   * Configurations changes in code
+* Setup Miniconda environment
+* Install PyCharm
+   * Configurations change for the Jaltantra	
+* Install AMPL
+* Install GAMS
+
