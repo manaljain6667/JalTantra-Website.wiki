@@ -3,3 +3,5 @@
 * [Install-Tomcat-Web-Server](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-Tomcat-Web-Server)
 * [Uninstall tomcat](https://github.com/manaljain6667/JalTantra-Website/wiki/Uninstall-tomcat)
 * [Clone GitRepo](https://github.com/manaljain6667/JalTantra-Website/wiki/Clone-GitRepo)
+* [Install IntelliJ](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-IntelliJ)
+* [Edit configurations in Intellij](https://github.com/manaljain6667/JalTantra-Website/wiki/Edit-configurations-in-Intellij)
