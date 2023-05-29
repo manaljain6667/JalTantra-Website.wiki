@@ -1,2 +1,2 @@
-* [Installation-Guide-for-JalTantra-System-Looped](https://github.com/manaljain6667/JalTantra-Website/wiki/Installation-Guide-for-JalTantra-System-Looped)
+* [Home](https://github.com/manaljain6667/JalTantra-Website/wiki/)
 * [Prerequisite for JalTantra System Looped](https://github.com/manaljain6667/JalTantra-Website/wiki/Prerequisite-for-JalTantra-System-Looped)
