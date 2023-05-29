@@ -9,10 +9,10 @@ contents of this wiki :
 * [Clone GitRepo](https://github.com/manaljain6667/JalTantra-Website/wiki/Clone-GitRepo)
 * [Install IntelliJ](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-IntelliJ)
    * [Edit configurations in Intellij](https://github.com/manaljain6667/JalTantra-Website/wiki/Edit-configurations-in-Intellij)
-   * Configurations changes in code
-* Setup Miniconda environment
-* Install PyCharm
-   * Configurations change for the Jaltantra	
-* Install AMPL
-* Install GAMS
+   * [Configurations changes in code](https://github.com/manaljain6667/JalTantra-Website/wiki/Configurations-changes-in-code)
+* [Setup Miniconda environment (for python scripts)](https://github.com/manaljain6667/JalTantra-Website/wiki/Setup-Miniconda-environment-(for-python-scripts))
+* [Install PyCharm](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-PyCharm)
+   * [Configurations change for the loop code](https://github.com/manaljain6667/JalTantra-Website/wiki/Configurations-change-for-the-loop-code)	
+* [Install AMPL](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-AMPL)
+* [Install GAMS](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-GAMS)
 
