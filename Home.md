@@ -2,7 +2,7 @@ Welcome to the JalTantra-Website wiki!
 
 contents of this wiki :
 * [prerequisites](https://github.com/manaljain6667/JalTantra-Website/wiki/Prerequisite-for-JalTantra-System-Looped)
-* Install Tomcat Web Server
+* [Install-Tomcat-Web-Server](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-Tomcat-Web-Server)
    * Uninstall tomcat
 * Clone GitRepo
 * Install IntelliJ
