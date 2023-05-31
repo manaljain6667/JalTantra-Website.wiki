@@ -9,4 +9,5 @@
 * [Setup Miniconda environment (for python scripts)](https://github.com/manaljain6667/JalTantra-Website/wiki/Setup-Miniconda-environment-(for-python-scripts))
 * [Install PyCharm](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-PyCharm)
   * [Configurations change for the loop code](https://github.com/manaljain6667/JalTantra-Website/wiki/Configurations-change-for-the-loop-code)
+* [Install AMPL](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-AMPL)
 * [Install GAMS](https://github.com/manaljain6667/JalTantra-Website/wiki/Install-GAMS)
